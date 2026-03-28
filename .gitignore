@@ -1,0 +1,23 @@
+# Iniciar git repositorio
+git init
+
+# Crear un archivo llamado .gitignore a la raiz del espacio de trabajo y pegar el siguiente contenido :
+# Python
+__pycache__/
+*.py[cod]
+
+# Environnement
+myenv
+.venv
+.env
+venv/
+.env.local
+
+# Django
+db.sqlite3
+media/
+staticfiles/
+static/
+
+# System
+.DS_Store
